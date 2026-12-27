@@ -1,0 +1,13 @@
+# Code style of atmega328p-hal (K&R braces, snake_case is a naming rule and
+# is not enforced by clang-format).
+BasedOnStyle: LLVM
+IndentWidth: 4
+UseTab: Never
+ColumnLimit: 100
+BreakBeforeBraces: Attach
+AllowShortFunctionsOnASingleLine: None
+AllowShortIfStatementsOnASingleLine: Never
+AllowShortLoopsOnASingleLine: false
+AllowShortBlocksOnASingleLine: Never
+PointerAlignment: Right
+SortIncludes: Never

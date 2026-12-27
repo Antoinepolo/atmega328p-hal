@@ -1,1 +1,15 @@
-.pio
+# PlatformIO
+.pio/
+
+# CLion / JetBrains
+.idea/
+cmake-build-*/
+
+# Generated documentation
+docs/html/
+
+# macOS
+.DS_Store
+
+# Personal test sketch (not published)
+sandbox/

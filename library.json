@@ -1,0 +1,26 @@
+{
+  "name": "atmega328p-hal",
+  "version": "0.1.0",
+  "description": "Lightweight, register-level hardware abstraction layer for the ATmega328P, written in C with zero-overhead inline functions.",
+  "keywords": ["avr", "atmega328p", "hal", "bare-metal", "gpio", "registers"],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Antoinepolo/atmega328p-hal.git"
+  },
+  "authors": {
+    "name": "Antoine Polo",
+    "url": "https://antoinepolo.be",
+    "maintainer": true
+  },
+  "license": "MIT",
+  "frameworks": "*",
+  "platforms": "atmelavr",
+  "headers": ["gpio.h"],
+  "build": {
+    "srcDir": "src",
+    "includeDir": "src"
+  },
+  "export": {
+    "exclude": [".pio", ".idea", "docs/html"]
+  }
+}

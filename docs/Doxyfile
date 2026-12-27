@@ -1,0 +1,32 @@
+# Doxygen configuration for atmega328p-hal.
+# Run from the repository root with: doxygen docs/Doxyfile
+# The HTML documentation is generated in docs/html/ (ignored by Git).
+
+PROJECT_NAME           = "atmega328p-hal"
+PROJECT_NUMBER         = 0.1.0
+PROJECT_BRIEF          = "Register-level HAL for the ATmega328P"
+
+OUTPUT_DIRECTORY       = docs
+HTML_OUTPUT            = html
+GENERATE_HTML          = YES
+GENERATE_LATEX         = NO
+
+INPUT                  = README.md src
+FILE_PATTERNS          = *.h *.c *.md
+RECURSIVE              = YES
+USE_MDFILE_AS_MAINPAGE = README.md
+EXCLUDE_PATTERNS       = */.pio/*
+
+OPTIMIZE_OUTPUT_FOR_C  = YES
+EXTRACT_STATIC         = YES
+EXTRACT_ALL            = NO
+WARN_IF_UNDOCUMENTED   = YES
+WARN_NO_PARAMDOC       = YES
+
+ENABLE_PREPROCESSING   = YES
+MACRO_EXPANSION        = NO
+PREDEFINED             = __AVR_ATmega328P__
+
+SOURCE_BROWSER         = YES
+GENERATE_TREEVIEW      = YES
+QUIET                  = YES
