@@ -1,12 +1,12 @@
 # atmega328p-hal
 
-![Language](https://img.shields.io/badge/language-C-00599C?logo=c&logoColor=white)
-![Architecture](https://img.shields.io/badge/arch-AVR-E0001B)
-![MCU](https://img.shields.io/badge/MCU-ATmega328P-E0001B)
-![Type](https://img.shields.io/badge/type-HAL-2EA043)
-![PlatformIO](https://img.shields.io/badge/PlatformIO-library-F5822A?logo=platformio&logoColor=white)
-![Version](https://img.shields.io/badge/version-0.1.0-blue)
-![License](https://img.shields.io/badge/license-MIT-lightgrey)
+![Language](docs/badges/language.svg)
+![Architecture](docs/badges/arch.svg)
+![MCU](docs/badges/mcu.svg)
+![Type](docs/badges/type.svg)
+![PlatformIO](docs/badges/platformio.svg)
+![Version](docs/badges/version.svg)
+![License](docs/badges/license.svg)
 
 A lightweight, register-level hardware abstraction layer for the **ATmega328P**, written in plain C.
 
