@@ -1,0 +1,2 @@
+# Headers of this project are C, not C++ (used by GitHub language stats)
+*.h linguist-language=C
