@@ -15,7 +15,7 @@
   "license": "MIT",
   "frameworks": "*",
   "platforms": "atmelavr",
-  "headers": ["gpio.h"],
+  "headers": ["gpio.h", "uart.h"],
   "build": {
     "srcDir": "src",
     "includeDir": "src"

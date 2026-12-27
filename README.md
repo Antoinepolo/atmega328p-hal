@@ -28,7 +28,7 @@ so the code is easy to follow next to it.
 | Module | Header | Description | Status |
 |---|---|---|---|
 | GPIO | `gpio.h` | Pin direction, pull-up, write, toggle, read | ✅ Available |
-| UART | `uart.h` | Serial communication with RX buffer | 🚧 Planned |
+| UART | `uart.h` | Serial communication with interrupt-driven RX buffer | ✅ Available |
 | ADC | `adc.h` | 10-bit analog readings, reference selection | 🚧 Planned |
 | External interrupts | `exti.h` | INT0, INT1 and pin change interrupts | 🚧 Planned |
 | Timers | `timer0.h`, `timer1.h`, `timer2.h` | Periodic interrupts and PWM | 🚧 Planned |
@@ -140,6 +140,7 @@ Each folder of `examples/` is a complete PlatformIO project linked to the librar
 |---|---|
 | `gpio_blink` | Blinks an LED on PB0 |
 | `gpio_button` | Lights an LED on PB0 while a button on PD2 is pressed |
+| `uart_echo` | Sends back every byte received on the UART at 9600 bauds |
 
 ```bash
 cd examples/gpio_blink
@@ -175,7 +176,7 @@ atmega328p-hal/
 ## Roadmap
 
 - [x] GPIO
-- [ ] UART
+- [x] UART
 - [ ] ADC
 - [ ] External interrupts
 - [ ] Timers and PWM

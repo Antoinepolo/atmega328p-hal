@@ -12,7 +12,7 @@ GENERATE_HTML          = YES
 GENERATE_LATEX         = NO
 
 INPUT                  = README.md src
-FILE_PATTERNS          = *.h *.c *.md
+FILE_PATTERNS          = *.h *.md
 RECURSIVE              = YES
 USE_MDFILE_AS_MAINPAGE = README.md
 EXCLUDE_PATTERNS       = */.pio/*
