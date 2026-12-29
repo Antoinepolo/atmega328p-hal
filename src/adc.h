@@ -135,6 +135,17 @@ void adc_set_reference(adc_reference_t reference);
 uint16_t adc_convert(void);
 
 /**
+ * @brief Runs several conversions and returns their rounded average.
+ *
+ * Averaging reduces the noise of the measurement. Blocks for samples times
+ * the duration of one conversion, about 1.7 ms for 16 samples at 16 MHz.
+ *
+ * @param samples Number of conversions, from 1 to 255. 0 is treated as 1.
+ * @return Average value between 0 and 1023.
+ */
+uint16_t adc_convert_average(uint8_t samples);
+
+/**
  * @brief Converts a raw ADC value to millivolts with integer arithmetic only.
  *
  * @param raw     Value returned by adc_convert().

@@ -110,6 +110,21 @@ uint16_t adc_convert(void) {
     return ADC;
 }
 
+uint16_t adc_convert_average(uint8_t samples) {
+    if (samples == 0) {
+        samples = 1;
+    }
+
+    /* 255 * 1023 does not fit in 16 bits, so the sum needs 32 bits. */
+    uint32_t sum = 0;
+    for (uint8_t i = 0; i < samples; i++) {
+        sum += adc_convert();
+    }
+
+    /* Adding half of the divisor before dividing rounds instead of truncating. */
+    return (uint16_t)((sum + samples / 2) / samples);
+}
+
 uint16_t adc_to_millivolts(uint16_t raw, uint16_t vref_mv) {
     /*
      * Vin = ADC * Vref / 1024. The product needs 32 bits (1023 * 5000 does

@@ -14,7 +14,8 @@ and this project follows [Semantic Versioning](https://semver.org/).
 - `uart` module with an interrupt-driven, lock-free reception buffer, polled
   transmission, rounded baud rate and error reporting (`uart_get_errors`).
 - `adc` module with a prescaler chosen from F_CPU at compile time, polled
-  conversions, reference selection and integer millivolt conversion.
+  conversions, averaging, reference selection and integer millivolt
+  conversion.
 - `exti` module with zero-overhead configuration of INT0, INT1 and pin change
   interrupts.
 - `gpio_blink`, `gpio_button`, `uart_echo`, `exti_int0`, `exti_pcint`

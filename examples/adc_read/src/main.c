@@ -2,8 +2,9 @@
  * @file main.c
  * @brief Reads a potentiometer on ADC5 and sends the value on the UART.
  *
- * Every 250 ms, the raw value (0 to 1023) and the voltage in millivolts are
- * sent at 9600 bauds. Open a serial monitor and turn the potentiometer.
+ * Every 250 ms, the average of 16 conversions (0 to 1023) and the matching
+ * voltage in millivolts are sent at 9600 bauds. Open a serial monitor and
+ * turn the potentiometer.
  *
  * Wiring
  * - Potentiometer ends -> 5 V and GND, wiper -> PC5 / ADC5 (pin 28)
@@ -32,7 +33,7 @@ int main(void) {
     uart_send_string("atmega328p-hal ADC read\r\n");
 
     while (1) {
-        uint16_t raw = adc_convert();
+        uint16_t raw = adc_convert_average(16);
         uint16_t mv = adc_to_millivolts(raw, 5000);
 
         uart_send_string("raw ");
