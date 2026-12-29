@@ -29,7 +29,7 @@ so the code is easy to follow next to it.
 |---|---|---|---|
 | GPIO | `gpio.h` | Pin direction, pull-up, write, toggle, read | ✅ Available |
 | UART | `uart.h` | Serial communication with interrupt-driven RX buffer | ✅ Available |
-| ADC | `adc.h` | 10-bit analog readings, reference selection | 🚧 Planned |
+| ADC | `adc.h` | 10-bit analog readings, reference selection, millivolt conversion | ✅ Available |
 | External interrupts | `exti.h` | INT0, INT1 and pin change interrupts | ✅ Available |
 | Timers | `timer0.h`, `timer1.h`, `timer2.h` | Periodic interrupts and PWM | 🚧 Planned |
 | TWI (I²C) | `twi.h` | I²C master | 🚧 Planned |
@@ -142,6 +142,7 @@ Each folder of `examples/` is a complete PlatformIO project linked to the librar
 | `gpio_button` | Lights an LED on PB0 while a button on PD2 is pressed |
 | `uart_echo` | Sends back every byte received on the UART at 9600 bauds |
 | `exti_int0` | Toggles an LED on PB0 each time a button on PD2 (INT0) is pressed |
+| `adc_read` | Reads a potentiometer on ADC5 and sends the value on the UART |
 | `exti_pcint` | Two buttons on PC0 and PC1 switch an LED on and off with a pin change interrupt |
 
 ```bash
@@ -179,7 +180,7 @@ atmega328p-hal/
 
 - [x] GPIO
 - [x] UART
-- [ ] ADC
+- [x] ADC
 - [x] External interrupts
 - [ ] Timers and PWM
 - [ ] TWI (I²C), SPI
